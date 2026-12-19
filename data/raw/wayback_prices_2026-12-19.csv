@@ -1,0 +1,56 @@
+service,plan,timestamp,snapshot_date,price_currency,billing_period,price_foreign_month,source_field,snapshot_file,extraction_status
+Suno,Free,20260502061212,2026-05-02,USD,free,0.0,initialPlans.monthly_price_usd,data/raw/wayback/suno_20260502061212.html,ok
+Suno,Pro,20260502061212,2026-05-02,USD,annual,8.0,initialPlans.annual_price_usd,data/raw/wayback/suno_20260502061212.html,ok
+Suno,Premier,20260502061212,2026-05-02,USD,annual,24.0,initialPlans.annual_price_usd,data/raw/wayback/suno_20260502061212.html,ok
+Suno,Free,20260602223950,2026-06-02,USD,free,0.0,initialPlans.monthly_price_usd,data/raw/wayback/suno_20260602223950.html,ok
+Suno,Pro,20260602223950,2026-06-02,USD,annual,8.0,initialPlans.annual_price_usd,data/raw/wayback/suno_20260602223950.html,ok
+Suno,Premier,20260602223950,2026-06-02,USD,annual,24.0,initialPlans.annual_price_usd,data/raw/wayback/suno_20260602223950.html,ok
+Suno,Free,20260707112108,2026-07-07,USD,free,0.0,initialPlans.monthly_price_usd,data/raw/wayback/suno_20260707112108.html,ok
+Suno,Pro,20260707112108,2026-07-07,USD,annual,8.0,initialPlans.annual_price_usd,data/raw/wayback/suno_20260707112108.html,ok
+Suno,Premier,20260707112108,2026-07-07,USD,annual,24.0,initialPlans.annual_price_usd,data/raw/wayback/suno_20260707112108.html,ok
+Suno,Free,20260801044302,2026-08-01,USD,free,0.0,initialPlans.monthly_price_usd,data/raw/wayback/suno_20260801044302.html,ok
+Suno,Pro,20260801044302,2026-08-01,USD,annual,8.0,initialPlans.annual_price_usd,data/raw/wayback/suno_20260801044302.html,ok
+Suno,Premier,20260801044302,2026-08-01,USD,annual,24.0,initialPlans.annual_price_usd,data/raw/wayback/suno_20260801044302.html,ok
+Suno,Free,20260902031002,2026-09-02,USD,free,0.0,initialPlans.monthly_price_usd,data/raw/wayback/suno_20260902031002.html,ok
+Suno,Pro,20260902031002,2026-09-02,USD,annual,8.0,initialPlans.annual_price_usd,data/raw/wayback/suno_20260902031002.html,ok
+Suno,Premier,20260902031002,2026-09-02,USD,annual,24.0,initialPlans.annual_price_usd,data/raw/wayback/suno_20260902031002.html,ok
+Suno,Free,20261003041511,2026-10-03,USD,free,0.0,initialPlans.monthly_price_usd,data/raw/wayback/suno_20261003041511.html,ok
+Suno,Pro,20261003041511,2026-10-03,USD,annual,8.0,initialPlans.annual_price_usd,data/raw/wayback/suno_20261003041511.html,ok
+Suno,Premier,20261003041511,2026-10-03,USD,annual,24.0,initialPlans.annual_price_usd,data/raw/wayback/suno_20261003041511.html,ok
+Suno,Free,20261101164512,2026-11-01,USD,free,0.0,initialPlans.monthly_price_usd,data/raw/wayback/suno_20261101164512.html,ok
+Suno,Pro,20261101164512,2026-11-01,USD,annual,8.0,initialPlans.annual_price_usd,data/raw/wayback/suno_20261101164512.html,ok
+Suno,Premier,20261101164512,2026-11-01,USD,annual,24.0,initialPlans.annual_price_usd,data/raw/wayback/suno_20261101164512.html,ok
+Suno,Free,20261202070703,2026-12-02,USD,free,0.0,initialPlans.monthly_price_usd,data/raw/wayback/suno_20261202070703.html,ok
+Suno,Pro,20261202070703,2026-12-02,USD,annual,8.0,initialPlans.annual_price_usd,data/raw/wayback/suno_20261202070703.html,ok
+Suno,Premier,20261202070703,2026-12-02,USD,annual,24.0,initialPlans.annual_price_usd,data/raw/wayback/suno_20261202070703.html,ok
+Suno,Platinum,20261202070703,2026-12-02,USD,annual,100.0,initialPlans.annual_price_usd,data/raw/wayback/suno_20261202070703.html,ok
+AIVA,Free,20250326115626,2025-03-26,EUR,free,0.0,option-price,data/raw/wayback/aiva_20250326115626.html,ok
+AIVA,Standard,20250326115626,2025-03-26,EUR,annual,11.0,option-price / Billed Annually,data/raw/wayback/aiva_20250326115626.html,ok
+AIVA,Pro,20250326115626,2025-03-26,EUR,annual,33.0,option-price / Billed Annually,data/raw/wayback/aiva_20250326115626.html,ok
+AIVA,Free,20250502004121,2025-05-02,EUR,free,0.0,option-price,data/raw/wayback/aiva_20250502004121.html,ok
+AIVA,Standard,20250502004121,2025-05-02,EUR,annual,11.0,option-price / Billed Annually,data/raw/wayback/aiva_20250502004121.html,ok
+AIVA,Pro,20250502004121,2025-05-02,EUR,annual,33.0,option-price / Billed Annually,data/raw/wayback/aiva_20250502004121.html,ok
+AIVA,Free,20260616033033,2026-06-16,EUR,free,0.0,option-price,data/raw/wayback/aiva_20260616033033.html,ok
+AIVA,Standard,20260616033033,2026-06-16,EUR,annual,11.0,option-price / Billed Annually,data/raw/wayback/aiva_20260616033033.html,ok
+AIVA,Pro,20260616033033,2026-06-16,EUR,annual,33.0,option-price / Billed Annually,data/raw/wayback/aiva_20260616033033.html,ok
+AIVA,Free,20261016105013,2026-10-16,EUR,free,0.0,option-price,data/raw/wayback/aiva_20261016105013.html,ok
+AIVA,Standard,20261016105013,2026-10-16,EUR,annual,11.0,option-price / Billed Annually,data/raw/wayback/aiva_20261016105013.html,ok
+AIVA,Pro,20261016105013,2026-10-16,EUR,annual,33.0,option-price / Billed Annually,data/raw/wayback/aiva_20261016105013.html,ok
+AIVA,Free,20261125070911,2026-11-25,EUR,free,0.0,option-price,data/raw/wayback/aiva_20261125070911.html,ok
+AIVA,Standard,20261125070911,2026-11-25,EUR,annual,11.0,option-price / Billed Annually,data/raw/wayback/aiva_20261125070911.html,ok
+AIVA,Pro,20261125070911,2026-11-25,EUR,annual,33.0,option-price / Billed Annually,data/raw/wayback/aiva_20261125070911.html,ok
+AIVA,Free,20261208174245,2026-12-08,EUR,free,0.0,option-price,data/raw/wayback/aiva_20261208174245.html,ok
+AIVA,Standard,20261208174245,2026-12-08,EUR,annual,11.0,option-price / Billed Annually,data/raw/wayback/aiva_20261208174245.html,ok
+AIVA,Pro,20261208174245,2026-12-08,EUR,annual,33.0,option-price / Billed Annually,data/raw/wayback/aiva_20261208174245.html,ok
+SOUNDRAW,Creator,20261016105013,2026-10-16,CAD,annual,8.33,pricingData.creator.fullAnnual,data/raw/wayback/soundraw_20261016105013.html,currency_mismatch
+SOUNDRAW,Artist Unlimited,20261016105013,2026-10-16,CAD,annual,24.92,pricingData.artistUnlimited.fullAnnual,data/raw/wayback/soundraw_20261016105013.html,currency_mismatch
+SOUNDRAW,Artist Pro,20261016105013,2026-10-16,CAD,annual,18.25,pricingData.artistPro.fullAnnual,data/raw/wayback/soundraw_20261016105013.html,currency_mismatch
+SOUNDRAW,Artist Starter,20261016105013,2026-10-16,CAD,annual,14.92,pricingData.artistStarter.fullAnnual,data/raw/wayback/soundraw_20261016105013.html,currency_mismatch
+SOUNDRAW,Creator,20261110071431,2026-11-10,CAD,annual,8.33,pricingData.creator.fullAnnual,data/raw/wayback/soundraw_20261110071431.html,currency_mismatch
+SOUNDRAW,Artist Unlimited,20261110071431,2026-11-10,CAD,annual,24.92,pricingData.artistUnlimited.fullAnnual,data/raw/wayback/soundraw_20261110071431.html,currency_mismatch
+SOUNDRAW,Artist Pro,20261110071431,2026-11-10,CAD,annual,18.25,pricingData.artistPro.fullAnnual,data/raw/wayback/soundraw_20261110071431.html,currency_mismatch
+SOUNDRAW,Artist Starter,20261110071431,2026-11-10,CAD,annual,14.92,pricingData.artistStarter.fullAnnual,data/raw/wayback/soundraw_20261110071431.html,currency_mismatch
+SOUNDRAW,Creator,20261207204330,2026-12-07,CAD,annual,8.33,pricingData.creator.fullAnnual,data/raw/wayback/soundraw_20261207204330.html,currency_mismatch
+SOUNDRAW,Artist Unlimited,20261207204330,2026-12-07,CAD,annual,24.92,pricingData.artistUnlimited.fullAnnual,data/raw/wayback/soundraw_20261207204330.html,currency_mismatch
+SOUNDRAW,Artist Pro,20261207204330,2026-12-07,CAD,annual,18.25,pricingData.artistPro.fullAnnual,data/raw/wayback/soundraw_20261207204330.html,currency_mismatch
+SOUNDRAW,Artist Starter,20261207204330,2026-12-07,CAD,annual,14.92,pricingData.artistStarter.fullAnnual,data/raw/wayback/soundraw_20261207204330.html,currency_mismatch

@@ -1,0 +1,4 @@
+service,base_currency,snapshots_total,ok_snapshots,unconfirmed_snapshots,currency_mismatch_snapshots,download_error_snapshots,first_confirmed_date,last_confirmed_date,confirmed_until,confirmed_days,assumed_days,currencies_found
+Suno,USD,19,8,11,0,0,2026-05-02,2026-12-02,2026-12-18,231,852,USD
+AIVA,EUR,6,6,0,0,0,2025-03-26,2026-12-08,2026-12-18,633,450,EUR
+SOUNDRAW,USD,3,0,0,3,0,,,,0,1083,CAD

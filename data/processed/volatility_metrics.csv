@@ -1,0 +1,13 @@
+metric_type,name,service,plan,currency,mean,std,cv_pct,correlation,min,max
+currency_rate,Курс USD,,,USD,85.224629,7.700501,9.0355,,70.7902,109.5782
+currency_rate,Курс EUR,,,EUR,95.266727,5.694659,5.9776,,81.9823,116.141
+correlation_pct_change,USD/EUR дневные изменения,,,USD/EUR,,,,0.782663,,
+plan,Suno / Pro,Suno,Pro,USD,681.79711,61.604134,9.0356,,566.32,876.63
+plan,Suno / Premier,Suno,Premier,USD,2045.391228,184.812104,9.0355,,1698.96,2629.88
+plan,Suno / Platinum,Suno,Platinum,USD,8522.462862,770.050071,9.0355,,7079.02,10957.82
+plan,AIVA / Standard,AIVA,Standard,EUR,1047.934007,62.641174,5.9776,,901.81,1277.55
+plan,AIVA / Pro,AIVA,Pro,EUR,3143.802124,187.923548,5.9776,,2705.42,3832.65
+plan,SOUNDRAW / Creator,SOUNDRAW,Creator,USD,510.495402,46.125994,9.0355,,424.03,656.37
+plan,SOUNDRAW / Artist Starter,SOUNDRAW,Artist Starter,USD,894.006427,80.77837,9.0355,,742.59,1149.48
+plan,SOUNDRAW / Artist Pro,SOUNDRAW,Artist Pro,USD,1072.978089,96.949195,9.0355,,891.25,1379.59
+plan,SOUNDRAW / Artist Unlimited,SOUNDRAW,Artist Unlimited,USD,1490.578652,134.681955,9.0355,,1238.12,1916.52
